@@ -1,4 +1,4 @@
-# Informatie Verzamelen
+# Analyseren
 
 # Structureren
 

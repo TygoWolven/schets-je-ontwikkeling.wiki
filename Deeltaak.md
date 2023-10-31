@@ -1,7 +1,7 @@
-** Informatie Verzamelen
+# Informatie Verzamelen
 
-** Structureren
+# Structureren
 
-** Divergeren
+# Divergeren
 
-** Convergeren
+# Convergeren

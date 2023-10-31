@@ -1,7 +1,7 @@
 Voor deze deeltaak is het de bedoeling om je voortgang van de beginperiode te weergeven in een praatplaat. Onder de beginperiode versta ik sprint 1 t/m 3. De deeltaak heb ik hier onder uitgewerkt.
 
 # Analyseren
-Om te beginnen met het eerste, hebben we informatie nodig voor op de praatplaat. Dit heb ik aan de hand gedaan van een aantal sticky notes.
+Om te beginnen met het eerste, hebben we informatie nodig voor op de praatplaat. Hiervoor gebruik ik sticky notes.
 
 ![sprint3deeltaakontwikkeling](https://github.com/TygoWolven/schets-je-ontwikkeling/assets/144010858/ad6e2f23-f626-4a1e-aafe-ebf470cfad78)
 

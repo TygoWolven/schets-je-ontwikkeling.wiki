@@ -3,8 +3,7 @@ Voor deze deeltaak is het de bedoeling om je voortgang van de beginperiode te we
 # Analyseren
 Om te beginnen met het eerste, hebben we informatie nodig voor op de praatplaat. Hiervoor gebruik ik sticky notes.
 
-![sprint3deeltaakontwikkeling](https://github.com/TygoWolven/schets-je-ontwikkeling/assets/144010858/ad6e2f23-f626-4a1e-aafe-ebf470cfad78)
-
+<img width="700" alt="" src="sprint3deeltaakontwikkeling](https://github.com/TygoWolven/schets-je-ontwikkeling/assets/144010858/ad6e2f23-f626-4a1e-aafe-ebf470cfad78">
 
 # Structureren
 Bij het structuren zetten we deze sticky notes rond een tijdlijn om te kijken wat er al is gebeurd, en wat er nog komen gaat.
